@@ -1,0 +1,16 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #0b1220cc;
+  backdrop-filter: blur(4px);
+  border-bottom: 1px solid #1f2937;
+}
+.header__content { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.header__brand { display: flex; align-items: center; text-decoration: none; color: inherit; }
+.brand__logo { font-size: 22px; margin-right: 8px; }
+.brand__name { font-weight: 700; letter-spacing: 0.3px; }
+.header__nav { display: flex; align-items: center; gap: 12px; }
+.header__nav .nav__link { color: var(--text); text-decoration: none; padding: 8px 12px; border-radius: 8px; border: 1px solid transparent; }
+.header__nav .nav__link:hover { background: #0f1a30; border-color: #243147; }
+.header__logout { background: transparent; color: var(--text); border: 1px solid #243147; padding: 8px 12px; border-radius: 8px; cursor: pointer; }

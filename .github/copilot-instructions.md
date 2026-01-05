@@ -1,0 +1,9 @@
+ - [x] Verify that the copilot-instructions.md file in the .github directory is created.
+ - [x] Clarify Project Requirements — React + Vite frontend-only Jobby App.
+ - [x] Scaffold the Project — Vite React app with routing set up.
+ - [x] Customize the Project — Implement pages, components, filters, and search.
+ - [x] Install Required Extensions — None required; skipping.
+ - [x] Compile the Project — `npm install` and `npm run build` succeeded.
+ - [x] Create and Run Task — Not needed for this project; skipping.
+ - [ ] Launch the Project — Pending user confirmation to run dev server.
+ - [x] Ensure Documentation is Complete — README added and this file cleaned.
